@@ -1,0 +1,45 @@
+{
+  "_comment": "Shared runtime config. Read by @CortexLink Enforce Script AND by the Python daemon. Copy to C:\\CortexLink\\cortexlink.json. ipc_root MUST resolve to the same absolute directory on both sides (mod writes via $profile:CortexLink/..., daemon reads via ipc_root).",
+
+  "ipc_root":           "C:\\DayZServer\\profiles\\CortexLink",
+
+  "tickIntervalSec":    1.0,
+  "tick_interval_sec":  1.0,
+  "poll_interval_s":    0.15,
+  "maxAgents":          8,
+  "coopMode":           false,
+  "coop_mode":          false,
+  "logObservations":    false,
+
+  "ollama_url":         "http://127.0.0.1:11434",
+  "ollama_model":       "qwen2.5:7b-instruct-q5_K_M",
+  "ollama_keep_alive":  "30m",
+  "llm_timeout_s":      5.0,
+  "max_output_tokens":  256,
+  "temperature":        0.4,
+
+  "adminIds": [
+    "REPLACE_WITH_YOUR_STEAM_ID64"
+  ],
+
+  "personas": [
+    {
+      "id":            "scientist",
+      "npcClassName":  "SurvivorM_Jose",
+      "systemPrompt":  "You are a cautious ex-researcher surviving in Chernarus. You avoid combat, scavenge methodically, and speak in short clipped sentences.",
+      "loadout":       ""
+    },
+    {
+      "id":            "medic",
+      "npcClassName":  "SurvivorM_Niki",
+      "systemPrompt":  "You are a battlefield medic. Follow the nearest friendly player, heal anyone below 60 HP, and stay in cover.",
+      "loadout":       ""
+    },
+    {
+      "id":            "raider",
+      "npcClassName":  "SurvivorM_Boris",
+      "systemPrompt":  "You are an aggressive bandit. Ambush from elevation, call shots to squadmates via scratchpad, retreat below 30 HP.",
+      "loadout":       ""
+    }
+  ]
+}
